@@ -1,0 +1,5 @@
+order_id,customer_id,amount
+101,1,10
+102,2,20
+103,3,30
+104,,40

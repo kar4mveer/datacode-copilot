@@ -1,0 +1,5 @@
+customer_id,name,region
+1,Asha,North
+1,Asha,north 
+2,Ravi,South
+3,,South
